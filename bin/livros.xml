@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<catalogo>
+
+    <livro>
+        <titulo>Java Básico</titulo>
+        <autor>João</autor>
+        <preco>60.0</preco>
+    </livro>
+
+    <livro>
+        <titulo>POO em Java</titulo>
+        <autor>Maria</autor>
+        <preco>80.0</preco>
+    </livro>
+
+    <livro>
+        <titulo>Estrutura de Dados</titulo>
+        <autor>Carlos</autor>
+        <preco>110.0</preco>
+    </livro>
+
+</catalogo>
